@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Salidas de laboratorio / capturas
+images/
+fs/script/concepto/output
+
+# Binarios de mitmproxy (instálalos con pip)
+mitmproxy/mitmdump
+mitmproxy/mitmproxy
+mitmproxy/mitmweb
